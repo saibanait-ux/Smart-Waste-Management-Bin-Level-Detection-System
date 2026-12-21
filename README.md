@@ -16,7 +16,7 @@ The current implementation uses simulated sensor readings through a Python and S
 
 Experience the Smart Waste Management & Bin Level Detection System through the interactive Streamlit dashboard.
 
-🚀 Live Application: "Click Here to View Live Demo" (ADD_YOUR_STREAMLIT_LIVE_LINK_HERE)
+🚀 Live Application: "Click Here to View Live Demo" (https://smart-waste-management-bin-level-detection-system-lw6cgefuvqx9.streamlit.app/)
 
 Note: The live demo link will be updated after deployment.
 
