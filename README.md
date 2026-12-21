@@ -196,6 +196,36 @@ ThingSpeak| Proposed cloud data monitoring
 AWS IoT Core| Advanced cloud integration option
 GitHub| Source-code management
 Streamlit Community Cloud| Application deployment
+📸 Project Screenshots
+
+1. Bin Status Distribution
+
+"Bin Status Distribution" (bin-status-distribution.png)
+
+2. Current Fill Level by Bin
+
+"Current Fill Level by Bin" (current-fill-level-by-bin.png)
+
+3. Fill Level Comparison
+
+"Fill Level Comparison" (fill-level-comparison.png)
+
+4. Historical Bin Fill-Level Readings
+
+"Historical Bin Fill-Level Readings" (historical-bin-fill-level-readings.png)
+
+5. Dashboard Visualization
+
+"Dashboard Visualization" (plot-image.png)
+
+6. Additional Dashboard Visualization
+
+"Additional Dashboard Visualization" (plot-image%20(1).png)
+
+7. Temperature and Humidity by Bin
+
+"Temperature and Humidity by Bin" (temperature-and-humidity-by-bin.png)
+
 
 📡 Hardware Components (Planned)
 
